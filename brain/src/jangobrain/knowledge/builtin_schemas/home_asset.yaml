@@ -1,0 +1,10 @@
+type: home_asset
+label: Home Asset
+folder: 06_Home
+id_prefix: home
+fields:
+  category: string
+  location_in_home: string
+  installed_on: date
+  maintenance_interval_days: number
+  warranty_until: date

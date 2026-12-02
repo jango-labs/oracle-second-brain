@@ -1,0 +1,10 @@
+type: audio_system
+label: Audio system
+folder: 10_Entertainment/Audio Systems
+id_prefix: system
+description: A logical grouping of audio equipment (a planned or installed system). Membership never implies purchase or connection.
+required: [system_status]
+fields:
+  system_status: {type: enum, values: [planned, building, installed, retired]}
+  components: refs
+  budget_note: string

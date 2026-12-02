@@ -1,0 +1,9 @@
+type: restaurant
+label: Restaurant
+folder: 07_Food
+id_prefix: restaurant
+fields:
+  cuisine: string
+  place: ref
+  visited_on: list
+  would_return: {type: enum, values: ["yes", "no", "maybe"]}

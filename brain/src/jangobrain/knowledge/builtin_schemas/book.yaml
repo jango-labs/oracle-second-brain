@@ -1,0 +1,8 @@
+type: book
+label: Book
+folder: 08_Learning
+id_prefix: book
+fields:
+  author: string
+  reading_status: {type: enum, values: [want, reading, finished, abandoned]}
+  isbn: string

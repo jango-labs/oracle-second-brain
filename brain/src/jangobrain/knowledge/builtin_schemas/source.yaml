@@ -1,0 +1,13 @@
+type: source
+label: Source
+folder: 13_Reference/Sources
+id_prefix: src
+description: Lightweight vault pointer to an original in the managed source repository. The original stays immutable outside the vault.
+required: [source_type, content_sha256]
+fields:
+  source_type: {type: enum, values: [document, web, image, video, email, other]}
+  content_sha256: string
+  original_location: string
+  captured_at: date
+  repo_path: string
+  user_context: text

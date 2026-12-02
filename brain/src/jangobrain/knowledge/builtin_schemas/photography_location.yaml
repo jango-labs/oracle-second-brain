@@ -1,0 +1,10 @@
+type: photography_location
+label: Photography Location
+folder: 04_Photography
+id_prefix: photoloc
+fields:
+  place: ref
+  subjects: list
+  best_season: string
+  best_time: string
+  access_notes: text

@@ -1,0 +1,8 @@
+type: topic
+label: Topic
+folder: 13_Reference
+id_prefix: topic
+description: Generic fallback for subjects with no specialised type.
+fields:
+  area: string
+  related: refs

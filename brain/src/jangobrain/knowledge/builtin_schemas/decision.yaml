@@ -1,0 +1,15 @@
+type: decision
+label: Decision
+folder: 40_Decisions
+id_prefix: dec
+required: [decision_status]
+fields:
+  decision_status: {type: enum, values: [proposed, decided, revisited, reversed]}
+  decided_on: date
+  context: text
+  options_considered: list
+  decision: text
+  rationale: text
+  consequences: text
+  project: ref
+  supersedes: refs

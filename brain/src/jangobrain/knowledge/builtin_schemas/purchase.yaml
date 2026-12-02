@@ -1,0 +1,19 @@
+type: purchase
+label: Purchase
+folder: 11_Purchases
+id_prefix: purchase
+fields:
+  product: ref
+  purchased_on: date
+  vendor: string
+  amount: number
+  currency: string
+  warranty_until: date
+  order_number: string
+  retailer_sku: string
+  mfr_part: string
+  brand: string
+  category: string
+  item_status: string
+  image: string
+  image_credit: string

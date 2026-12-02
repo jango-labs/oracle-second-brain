@@ -1,0 +1,11 @@
+type: trip
+label: Trip
+folder: 03_Travel
+id_prefix: trip
+required: [trip_status]
+fields:
+  trip_status: {type: enum, values: [idea, planned, booked, underway, completed, cancelled]}
+  start_date: date
+  end_date: date
+  destinations: refs
+  companions: refs

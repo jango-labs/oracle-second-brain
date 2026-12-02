@@ -1,0 +1,18 @@
+type: album
+label: Album
+folder: 10_Entertainment/Vinyl
+id_prefix: album
+description: A record (vinyl, CD...) in your music collection. Imported from Discogs; the cover image sits beside the note.
+fields:
+  artists: list
+  label: string
+  catalog_number: string
+  release_year: number
+  format: string
+  genres: list
+  styles: list
+  country: string
+  discogs_id: number
+  discogs_url: string
+  date_added: date
+  cover: string

@@ -1,0 +1,11 @@
+type: equipment
+label: Equipment
+folder: 04_Photography
+id_prefix: equip
+fields:
+  kind: {type: enum, values: [camera, lens, tripod, accessory, software, other]}
+  brand: string
+  model: string
+  acquired_on: date
+  image: string
+  image_credit: string

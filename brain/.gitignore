@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.DS_Store
+# runtime data never belongs in this repo
+*.db
+*.db-wal
+*.db-shm
+*.log
+.env

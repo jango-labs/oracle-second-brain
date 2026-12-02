@@ -1,0 +1,9 @@
+type: document
+label: Document
+folder: 13_Reference
+id_prefix: doc
+fields:
+  doc_kind: string
+  issued_by: string
+  document_date: date
+  expires_on: date

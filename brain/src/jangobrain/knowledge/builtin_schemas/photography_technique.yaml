@@ -1,0 +1,8 @@
+type: photography_technique
+label: Photography Technique
+folder: 04_Photography
+id_prefix: phototech
+fields:
+  area: {type: enum, values: [autofocus, exposure, composition, panning, lighting, processing, field_craft, other]}
+  applies_to: list
+  related: refs

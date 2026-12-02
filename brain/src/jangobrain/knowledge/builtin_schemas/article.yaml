@@ -1,0 +1,8 @@
+type: article
+label: Article
+folder: 08_Learning
+id_prefix: article
+fields:
+  author: string
+  url: string
+  published: date

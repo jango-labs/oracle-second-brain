@@ -1,0 +1,7 @@
+type: journal_entry
+label: Journal Entry
+folder: 30_Journal
+id_prefix: journal
+fields:
+  entry_date: date
+  mood: string

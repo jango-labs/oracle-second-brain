@@ -1,0 +1,28 @@
+type: audio_equipment
+label: Audio equipment
+folder: 10_Entertainment/Audio
+id_prefix: audio
+description: A piece of audio gear you own or plan to buy. Manufacturer facts (links, manuals) are kept apart from your own ownership facts.
+required: [ownership_status]
+fields:
+  manufacturer: string
+  model: string
+  kind: {type: enum, values: [turntable, cd_player, cassette_deck, bluray_player, amplifier, preamplifier, receiver, av_processor, streamer, tuner, speakers, room_correction, cables, power_conditioner, remote, other]}
+  ownership_status: {type: enum, values: [owned, considering, planned, ordered, installed, sold, retired]}
+  description: text
+  manufacturer_url: string
+  manual_url: string
+  links: list
+  playback_formats: list
+  acquired_on: date
+  purchase_price: number
+  currency: string
+  location: string
+  serial_number: string
+  warranty: string
+  image: string
+  image_credit: string
+  images: list
+  image_hashes: list
+  related: refs
+  needs_photo: bool

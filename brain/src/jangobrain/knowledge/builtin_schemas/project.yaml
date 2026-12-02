@@ -1,0 +1,15 @@
+type: project
+label: Project
+folder: 05_Projects
+id_prefix: proj
+description: A living project note. No artificial deadlines.
+required: [project_status]
+fields:
+  project_status: {type: enum, values: [idea, active, paused, completed, abandoned]}
+  start_date: date
+  goal: text
+  architecture: text
+  key_decisions: refs
+  open_decisions: list
+  next_actions: list
+  related: refs

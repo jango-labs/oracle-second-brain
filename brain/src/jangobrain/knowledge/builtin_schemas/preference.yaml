@@ -1,0 +1,11 @@
+type: preference
+label: Preference
+folder: 41_Preferences
+id_prefix: pref
+description: Evidence-based preference. Changing an established preference requires review (Phase 6).
+required: [domain]
+fields:
+  domain: string
+  polarity: {type: enum, values: [likes, dislikes, neutral, mixed]}
+  basis: {type: enum, values: [explicit, observed, inferred]}
+  applies_to: ref

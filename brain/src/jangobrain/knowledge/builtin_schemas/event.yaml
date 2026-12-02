@@ -1,0 +1,10 @@
+type: event
+label: Event
+folder: 12_Events
+id_prefix: event
+fields:
+  event_date: date
+  end_date: date
+  location: ref
+  occurred: {type: enum, values: [planned, confirmed_occurred, mentioned_only, cancelled]}
+  participants: refs

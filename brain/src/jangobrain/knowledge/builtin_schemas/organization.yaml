@@ -1,0 +1,11 @@
+type: organization
+label: Organization
+folder: 13_Reference/Organizations
+id_prefix: org
+description: A company, brand, bank, airline, hotel group, agency or institution (not a product you bought).
+fields:
+  org_kind:
+    type: enum
+    values: [company, bank, airline, hotel, travel_service, retailer, government, nonprofit, school, other]
+  website: string
+  part_of: ref

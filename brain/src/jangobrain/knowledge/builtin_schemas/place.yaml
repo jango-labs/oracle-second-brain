@@ -1,0 +1,11 @@
+type: place
+label: Place
+folder: 02_Places
+id_prefix: place
+fields:
+  kind: {type: enum, values: [city, region, country, venue, landmark, park, other]}
+  located_in: ref
+  precision: {type: enum, values: [exact, neighbourhood, city, region, country]}
+  address: string
+  ownership: {type: enum, values: [own, rent, other]}
+  acquired_on: date

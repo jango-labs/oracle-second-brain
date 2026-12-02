@@ -1,0 +1,15 @@
+type: product
+label: Product
+folder: 11_Purchases
+id_prefix: product
+fields:
+  brand: string
+  model: string
+  category: string
+  url: string
+  buy_status:
+    type: enum
+    values: [considering, want_to_buy, purchased, passed]
+    description: "Where this product is in your buying decision"
+  image: string
+  image_credit: string

@@ -1,0 +1,9 @@
+type: person
+label: Person
+folder: 01_People
+id_prefix: person
+description: A person who matters to the user's knowledge (not an import of Contacts).
+fields:
+  relationship_to_user: string
+  birthday: date
+  contact_ref: {type: string, description: "Pointer to Contacts or other authority; do not copy details"}

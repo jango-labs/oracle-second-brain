@@ -1,0 +1,13 @@
+type: vehicle
+label: Vehicle
+folder: 11_Purchases/Vehicles
+id_prefix: veh
+description: A car or other vehicle you have owned, leased or financed. No VIN or plate numbers are stored.
+fields:
+  make: ref
+  model: string
+  vehicle_status: {type: enum, values: [current, sold, returned]}
+  how_acquired: {type: enum, values: [bought, leased, financed, other]}
+  acquired_on: date
+  sold_on: date
+  sold_year: number

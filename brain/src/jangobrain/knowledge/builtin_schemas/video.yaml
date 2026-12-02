@@ -1,0 +1,9 @@
+type: video
+label: Video
+folder: 08_Learning
+id_prefix: video
+fields:
+  url: string
+  channel: string
+  published: date
+  transcript_available: bool

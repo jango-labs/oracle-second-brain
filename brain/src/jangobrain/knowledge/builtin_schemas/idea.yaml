@@ -1,0 +1,7 @@
+type: idea
+label: Idea
+folder: 42_Ideas
+id_prefix: idea
+fields:
+  idea_status: {type: enum, values: [raw, exploring, adopted, dropped]}
+  related: refs

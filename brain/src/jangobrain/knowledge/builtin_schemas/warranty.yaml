@@ -1,0 +1,14 @@
+type: warranty
+label: Warranty
+folder: 11_Purchases/Warranties
+id_prefix: warranty
+description: A warranty, protection plan or service contract. Drives renewal reminders on the Today page.
+fields:
+  provider: string
+  covers: ref
+  plan: string
+  reference: string
+  start_date: date
+  end_date: date
+  warranty_status: {type: enum, values: [active, renewed, declined, expired]}
+  remind_after: date

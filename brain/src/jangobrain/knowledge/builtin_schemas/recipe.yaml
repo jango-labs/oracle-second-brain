@@ -1,0 +1,9 @@
+type: recipe
+label: Recipe
+folder: 07_Food
+id_prefix: recipe
+fields:
+  servings: number
+  ingredients: list
+  source_url: string
+  cuisine: string

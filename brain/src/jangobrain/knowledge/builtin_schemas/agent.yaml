@@ -1,0 +1,10 @@
+type: agent
+label: AI Agent
+folder: 50_AI_Agents
+id_prefix: agent
+description: Human-readable description of one of the Brain's specialist agent profiles (profiles themselves live in config/agents).
+fields:
+  agent_id: string
+  tools: list
+  knowledge_domains: list
+  action_boundaries: list
