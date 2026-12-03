@@ -5,8 +5,8 @@ on:
 permissions: { contents: read }
 jobs:
   brain:
-    # Verified on macOS (the operational platform). Live-model and Keychain tests are excluded.
-    runs-on: macos-latest
+    # Live-model and Keychain tests are excluded. macOS runs in macos.yml.
+    runs-on: ubuntu-latest
     timeout-minutes: 30
     defaults: { run: { working-directory: brain } }
     steps:

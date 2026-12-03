@@ -1,0 +1,19 @@
+name: macOS
+# macOS is the operational platform. Hosted macOS runners can wait a long time for capacity,
+# so this runs outside pull-request checks: on pushes to main, weekly, and on demand.
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: "0 6 * * 1" }]
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  brain:
+    # Verified on macOS (the operational platform). Live-model and Keychain tests are excluded.
+    runs-on: macos-latest
+    timeout-minutes: 30
+    defaults: { run: { working-directory: brain } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen --python 3.12
+      - run: .venv/bin/python -m pytest -q -m "not ollama and not keychain"
