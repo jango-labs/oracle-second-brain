@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 30
     defaults: { run: { working-directory: brain } }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v6
       - run: uv sync --frozen --python 3.12
       - run: .venv/bin/python -m pytest -q -m "not ollama and not keychain"
@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 15
     defaults: { run: { working-directory: jango-ai } }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with: { node-version: 24, cache: npm, cache-dependency-path: jango-ai/package-lock.json }
       - run: npm ci
