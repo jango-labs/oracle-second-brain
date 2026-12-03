@@ -1,5 +1,6 @@
 import json
 import shutil
+import sys
 
 import pytest
 
@@ -110,6 +111,7 @@ def test_lost_original_is_caught_not_papered_over(brain):
     assert not r["ok"] and any("originals match" in c["check"] and not c["ok"] for c in r["checks"])
 
 
+@pytest.mark.skipif(sys.platform != "darwin", reason="clone mode uses APFS copy-on-write clones (macOS only)")
 def test_clone_mode_keeps_originals_inside_the_snapshot_and_survives_loss(brain):
     m = B.take_snapshot(brain.settings, originals="clone")
     p = brain.repo.original_path(brain.sid)

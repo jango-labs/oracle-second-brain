@@ -9,4 +9,5 @@ Versions follow [Semantic Versioning](https://semver.org).
 - Fixed: the synthetic test library contained a "future" trip dated November 2026, which made two tests fail once that date passed; it is now dated 2030.
 - Web app: Next.js upgraded to 16.5.0 to address published advisories affecting 16.0.0–16.4.4.
 - Public-edition hygiene: synthetic names in tests; personal-collection importers, the build journal and owner-specific guides removed; private hostnames, paths and contact details replaced with placeholders.
-- Added CI, secret scanning, CodeQL and Dependabot.
+- Added CI (Brain tests on Linux for pull requests and on macOS in a separate workflow), secret scanning, CodeQL and Dependabot.
+- Service status no longer fails when `launchctl` is unavailable (non-macOS); it reports the service as not loaded.

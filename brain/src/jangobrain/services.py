@@ -85,7 +85,10 @@ def _domain() -> str:
 
 
 def _launchctl(*args: str) -> subprocess.CompletedProcess[str]:
-    return subprocess.run(["launchctl", *args], capture_output=True, text=True, timeout=30)
+    try:
+        return subprocess.run(["launchctl", *args], capture_output=True, text=True, timeout=30)
+    except FileNotFoundError:                     # not macOS: report "not loaded" instead of failing
+        return subprocess.CompletedProcess(["launchctl", *args], 127, "", "launchctl is not available (macOS only)")
 
 
 def install(svc: Service, s: Settings, start: bool = True) -> Path:
