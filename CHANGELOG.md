@@ -2,6 +2,15 @@
 
 Versions follow [Semantic Versioning](https://semver.org).
 
+## [1.0.0-rc.1] — Release candidate (community edition)
+
+- Maturity reassessed: The Oracle is in daily operational use; the public community edition is a release candidate.
+- CI: pull-request checks run on Linux; the macOS workflow runs on demand.
+- Service status degrades gracefully where `launchctl` is unavailable; the APFS clone test runs on macOS only.
+- Declared package versions aligned with the release version.
+- Dependency updates grouped; repository rulesets protect `main` and release tags.
+- Clean-install validation from a fresh clone on macOS (see README → Maturity).
+
 ## [0.9.0] — Beta (first public edition)
 
 - First public release of the Brain service, the Oracle web app (`jango-ai/`) and the read-only MCP adapter.

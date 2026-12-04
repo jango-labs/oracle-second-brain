@@ -33,3 +33,8 @@ Reference: the original step-by-step build notes are in [brain/docs/INSTALL.md](
 - Backup and recovery: [brain/docs/BACKUP.md](brain/docs/BACKUP.md), [brain/docs/RECOVERY.md](brain/docs/RECOVERY.md). `jangobrain backup snapshot --verify --restore-test` proves a snapshot can rebuild a working Brain.
 - Upgrade: take a snapshot, `git pull`, `uv sync`, `npm ci && npm run build`, run the tests, restart the services.
 - Uninstall: `jangobrain service uninstall <each>`, remove the `jango-brain` entry from Claude Desktop's config, delete Keychain items with service `com.jango.brain`, then delete the root folder only if you no longer need your knowledge.
+
+## Validated installation
+
+- **Platforms:** macOS 26 on Apple silicon (operational platform). Linux: Brain and web test suites pass in CI; OCR helper, Keychain and launchd integration are macOS-only. Windows: not supported.
+- **Last validated:** 2026-12-04, fresh clone on macOS: Brain 313/313 tests (live-model and Keychain tests excluded), web type-check, 6/6 tests, build. Linux CI on every pull request.

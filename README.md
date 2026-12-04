@@ -2,13 +2,26 @@
 
 **A private, local-first memory for your life: capture what you already receive, let a local AI file the facts, and ask questions that come back with their evidence.**
 
-![Status: Beta](https://img.shields.io/badge/status-beta-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Tests: 313 passing](https://img.shields.io/badge/brain%20tests-313%20passing-brightgreen)
+![operational: in daily use](https://img.shields.io/badge/operational-in%20daily%20use-2f6f9f) ![public release: 1.0.0-rc.1 community edition](https://img.shields.io/badge/public%20release-1.0.0--rc.1%20community%20edition-1f6feb) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Tests: 313 passing](https://img.shields.io/badge/brain%20tests-313%20passing-brightgreen)
 
 ![The Oracle — Today page with synthetic data](docs/screenshots/second-brain-today-1440.png)
 
 > Screenshots show the application with a **synthetic** library (invented projects, companies, records and trips). No personal vault, document, email or database is included in this repository.
 
 ---
+
+## Maturity
+
+| Aspect | Assessment |
+|---|---|
+| **Operational maturity** | **Operational, in daily use.** The Brain API, worker and web app run continuously on the author's Mac (uninterrupted since 2026-11-12 at assessment); the knowledge vault is updated daily and snapshots are scheduled. |
+| **Public edition** | **Community Edition.** Full source with a synthetic test library. No personal vault, document, email or database. |
+| **Public release** | **1.0.0-rc.1, release candidate.** |
+| **Supported platforms** | macOS 26 on Apple silicon (operational platform). Linux: Brain and web test suites pass in CI; OCR helper, Keychain and launchd integration are macOS-only. Windows: not supported. |
+| **Validation** | 2026-12-04, fresh clone on macOS: Brain 313/313 tests (live-model and Keychain tests excluded), web type-check, 6/6 tests, build. Linux CI on every pull request. |
+| **Before a stable 1.0.0** | Install the services with Ollama on a clean macOS account (not possible on the author's machine without disturbing the running instance), and run the four opt-in live-model/Keychain tests as a release check. |
+
+Operational maturity describes the author's own installation; public release maturity describes this repository.
 
 ## Executive overview
 
