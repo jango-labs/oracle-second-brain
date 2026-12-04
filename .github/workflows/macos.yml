@@ -1,13 +1,13 @@
 name: macOS
-# macOS is the operational platform. Hosted macOS runners can wait a long time for capacity,
-# so this runs outside pull-request checks: on pushes to main, weekly, and on demand.
+# macOS is the operational platform. GitHub-hosted macOS runners have not been available to this
+# organization (jobs are cancelled before any step runs), so this workflow runs only on demand.
+# macOS results come from local validation on the owner's Mac; see the README "Installation" section.
 on:
-  push: { branches: [main] }
-  schedule: [{ cron: "0 6 * * 1" }]
   workflow_dispatch:
 permissions: { contents: read }
 jobs:
   brain:
+    name: brain (macOS)
     # Verified on macOS (the operational platform). Live-model and Keychain tests are excluded.
     runs-on: macos-latest
     timeout-minutes: 30
