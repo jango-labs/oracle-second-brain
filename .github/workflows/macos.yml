@@ -17,7 +17,9 @@ on:
         type: boolean
         default: false
 permissions: { contents: read }
-concurrency: { group: macos-${{ github.ref }}, cancel-in-progress: false }
+concurrency:
+  group: macos-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   brain:
     name: brain (macOS ${{ matrix.image }})
