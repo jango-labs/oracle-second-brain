@@ -1,15 +1,28 @@
 name: macOS
-# macOS is the operational platform. GitHub-hosted macOS runners have not been available to this
-# organization (jobs are cancelled before any step runs), so this workflow runs only on demand.
-# macOS results come from local validation on the owner's Mac; see the README "Installation" section.
+# macOS validation, separate from pull-request CI so runner availability can never block a merge.
+# Runner investigation (2026-12-04): for this organization the GitHub-hosted Intel images (macos-15-intel,
+# macos-26-intel) pick up jobs within seconds, while the Apple-silicon pool (macos-latest = macos-26 arm64,
+# macos-15) leaves jobs queued. The Oracle cannot use Intel (see the matrix note), so this workflow attempts
+# Apple silicon weekly and on demand; a queued job costs nothing and never blocks a pull request.
+# Free on public repositories (standard runners only). Runs weekly and on demand.
 on:
+  schedule:
+    - cron: "23 7 * * 1"     # weekly, Monday 07:23 UTC
   workflow_dispatch:
 permissions: { contents: read }
+concurrency:
+  group: macos-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   brain:
-    name: brain (macOS)
-    # Verified on macOS (the operational platform). Live-model and Keychain tests are excluded.
-    runs-on: macos-latest
+    name: brain (macOS ${{ matrix.image }})
+    strategy:
+      fail-fast: false
+      matrix:
+        # Apple silicon only: cryptography 50 and lancedb 0.42 publish no Intel-macOS wheels, so an Intel runner
+        # compiles them from Rust source and exceeds the time limit (2026-12-04). The Oracle targets Apple silicon.
+        image: ["macos-26"]
+    runs-on: ${{ matrix.image }}
     timeout-minutes: 30
     defaults: { run: { working-directory: brain } }
     steps:
